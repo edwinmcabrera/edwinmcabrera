@@ -2,9 +2,14 @@
 
 **Computer Science Engineering Student | Software Developer | Java, C & Web Development | PUCMM 🇩🇴**
 
-Soy estudiante de Ingeniería en Ciencias de la Computación en PUCMM y trabajo como programador en CompuFácil, en Santiago, República Dominicana.
+Soy estudiante de Ingeniería en Ciencias de la Computación en PUCMM y trabajo en **CompuFácil**, una empresa de venta y reparación de computadoras ubicada en Santiago de los Caballeros, República Dominicana.
 
-Me interesa el desarrollo de software para negocios, especialmente las aplicaciones de escritorio, el desarrollo web y la automatización de procesos.
+## Experiencia profesional
+
+En CompuFácil me encargo del diseño y la estructuración del área de ventas en línea y publicidad. Además, soy el programador a cargo de los proyectos de software de la empresa, entre ellos:
+
+- Desarrollo y mantenimiento de la página web oficial.
+- Desarrollo del sistema de comunicación interna entre Secretaría, Servicio al Cliente y el Taller de Reparación, orientado a la coordinación y el seguimiento de los servicios técnicos.
 
 ## Tecnologías
 
@@ -22,7 +27,8 @@ Me interesa el desarrollo de software para negocios, especialmente las aplicacio
 
 | Proyecto | Descripción |
 | --- | --- |
-| CompuFácil | Desarrollo y mantenimiento web, gestión digital y mejora de procesos internos. |
+| Página web oficial de CompuFácil | Desarrollo y mantenimiento web. |
+| Sistema de comunicación interna | Coordinación entre Secretaría, Servicio al Cliente y Taller de Reparación. |
 | Lector de códigos de barras | Aplicación de escritorio con Java, Swing, Maven y SQLite. |
 
 ### Académicos
