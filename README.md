@@ -1,32 +1,16 @@
-¡Hola! Mi nombre es Edwin Manuel Cabrera Frías 👋
+# ¡Hola! Soy Edwin Manuel Cabrera Frías 👋
 
- Estudiante de Ingeniería en Ciencias de la Computación | Desarrollador de software | Programador en Compufácil
+**Estudiante de Ingeniería en Ciencias de la Computación | Desarrollador de software**
 
-Soy un estudiante apasionado por la programación, la tecnología y el desarrollo de soluciones digitales para empresas. Actualmente fortalezco mis conocimientos mediante proyectos en C, Java y tecnologías web, con especial interés en los sistemas de facturación, gestión comercial y automatización de procesos.
+📍 Santiago, República Dominicana · 🎓 PUCMM · 💻 CompuFácil
 
-👨‍💻 Sobre mí
+Me apasiona desarrollar soluciones digitales para empresas, automatizar procesos y construir aplicaciones útiles. Actualmente trabajo con tecnologías web y Java, mientras fortalezco mis conocimientos de ingeniería de software.
 
-- 🎓 Estudio Ingeniería en Ciencias de la Computación en la [Pontificia Universidad Católica Madre y Maestra (PUCMM)](https://www.instagram.com/pucmm/).
-- 🏆 La PUCMM es reconocida por su excelencia académica como la universidad número uno de la República Dominicana y se encuentra en el rango 1401+ a nivel mundial, según el [QS World University Rankings 2027](https://www.pucmm.edu.do/rankings).
-- 📍 Vivo en Santiago, República Dominicana.
-- 💻 Tengo conocimientos de C, Java, HTML, CSS y JavaScript.
-- 🌐 Me interesan el desarrollo web, las aplicaciones de escritorio y los sistemas tecnológicos para negocios.
-- 🎯 Mi objetivo es crear soluciones útiles y sostenibles, mejorar continuamente y crecer profesionalmente como desarrollador.
+## Experiencia profesional
 
- 🏢 Experiencia en CompuFácil
+En [CompuFácil](https://www.instagram.com/compufacil_oficial/) participo en el desarrollo y mantenimiento web, la gestión de ventas digitales, el diseño comercial y la mejora de procesos internos.
 
-Actualmente trabajo como programador en [CompuFácil](https://www.instagram.com/compufacil_oficial/), empresa dominicana dedicada a la venta y reparación de computadoras, accesorios y soluciones tecnológicas.
-
-Dentro de la empresa desempeño responsabilidades en distintas áreas:
-
-- 🛒 Gestiono el departamento de ventas en línea y los canales digitales de la empresa.
-- 🎨 Diseño las piezas visuales y presentaciones comerciales de los productos.
-- ⚙️ Diseño y estructuro procesos internos sostenibles que contribuyen al crecimiento y organización de la empresa.
-- 💻 Participo activamente en el departamento de programación.
-- 🌐 Trabajo en el desarrollo, actualización y mantenimiento de la página web oficial de Compufácil.
-- 🚀 Colaboro en la evaluación e implementación de nuevas tecnologías para mejorar la experiencia digital de la empresa y sus clientes.
-
-## 🛠️ Tecnologías
+## Tecnologías y herramientas
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -34,22 +18,35 @@ Dentro de la empresa desempeño responsabilidades en distintas áreas:
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-Proyectos
+## 📁 Proyectos
 
-- Sistema de taller automotriz: programa desarrollado en C utilizando estructuras, listas enlazadas y archivos binarios.
-- Sitio web de Compufácil:página web responsive desarrollada con HTML, CSS y JavaScript.
-- Lector de códigos de barras: aplicación de escritorio en desarrollo con Java, Swing, Maven y SQLite.
+### 💼 Proyectos profesionales
 
-📚 Actualmente aprendiendo
+Soluciones orientadas a necesidades reales de negocios.
 
-- Programación orientada a objetos con Java.
-- Desarrollo de interfaces gráficas con Swing.
-- Manejo de bases de datos con SQLite.
-- Desarrollo de sistemas de facturación y gestión comercial.
-- Git, GitHub y organización profesional de proyectos.
+- Sitio web de CompuFácil — desarrollo web responsive.
+- Lector de códigos de barras — aplicación de escritorio en desarrollo con Java, Swing, Maven y SQLite.
+
+### 🎓 Proyectos académicos
+
+Aplicaciones y ejercicios desarrollados durante mi formación universitaria.
+
+- Hotel Reservas — aplicación Java; repositorio privado.
+- Sistema de taller automotriz — práctica en C con estructuras, listas enlazadas y archivos binarios.
+
+### 📦 Proyectos archivados
+
+Espacio reservado para proyectos que ya no estén en desarrollo activo. Actualmente no hay repositorios archivados.
+
+## Actualmente aprendiendo
+
+- Programación orientada a objetos y desarrollo de aplicaciones con Java.
+- Bases de datos y arquitectura de software.
+- Sistemas de gestión comercial y automatización.
+- Git y buenas prácticas de desarrollo.
 
 ---
 
-Gracias por visitar mi perfil. Aquí iré publicando mis proyectos y mostrando mi crecimiento como desarrollador.
+Gracias por visitar mi perfil. Aquí compartiré mis proyectos y mi evolución como desarrollador.
